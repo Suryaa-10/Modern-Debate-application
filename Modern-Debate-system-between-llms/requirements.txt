@@ -1,0 +1,9 @@
+jupyter
+langchain
+pandas
+numpy
+matplotlib
+tqdm
+nest-asyncio
+pydantic
+python-dotenv
